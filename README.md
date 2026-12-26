@@ -178,7 +178,7 @@ The HTML report includes:
 - **Read-only**: No configuration changes are made to the tenant.
 - **No credential storage**: Tokens are held in memory only for the session duration.
 - **App-only auth**: For pipelines, use certificate-based auth — not client secrets.
-- **Least privilege**: Request only the Graph scopes listed above.
+- **Least privilege**: Check each endpoint against the [Microsoft Graph permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference). For interactive runs, check delegated scopes. For unattended runs, verify that the endpoint supports application permissions and that the app has the required consent. Delegated consent alone cannot authorize an app-only run.
 
 ---
 
